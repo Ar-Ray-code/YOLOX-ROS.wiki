@@ -95,14 +95,14 @@ wget -P ~/ros2_ws/src/YOLOX-ROS/weights/openvino https://github.com/Ar-Ray-code/
 
 Open [tiny_openvino.yaml](https://github.com/Ar-Ray-code/YOLOX-ROS/blob/main/yolox_ros_cpp/yolox_ros_cpp/param/tiny_openvino.yaml) and change `device: CPU` to `device: MYRIAD`.
 
-### 6. Build
+### 7. Build
 
 ```bash
 cd ~/ros2_ws
 colcon build --symlink-install --cmake-args -DYOLOX_USE_TENSORRT=OFF -DYOLOX_USE_OPENVINO=ON
 ```
 
-### 7. launch
+### 8. launch
 
 ```bash
 source ~/ros2_ws/install/setup.bash
