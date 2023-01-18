@@ -26,6 +26,7 @@ cd ~/ws_ros2/src
 git clone https://github.com/ros-perception/image_common.git -b ros2
 git clone https://github.com/ros-perception/vision_opencv.git -b humble
 git clone https://github.com/Ar-Ray-code/picamera_ros2
+git clone https://gitlab.com/boldhearts/ros2_v4l2_camera.git -b humble
 
 git clone https://github.com/Ar-Ray-code/YOLOX-ROS.git --recursive
 ```
