@@ -36,7 +36,7 @@ git clone https://github.com/Ar-Ray-code/YOLOX-ROS.git --recursive
 
 ```bash
 cd ~/ws_ros2
-./src/YOLOX-ROS/weights/onnx/install.bash yolox_nano
+./src/YOLOX-ROS/weights/onnx/download.bash yolox_nano
 ```
 
 ## 5. Build
